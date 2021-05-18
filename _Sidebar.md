@@ -1,1 +1,3 @@
 # Crocrodile
+## Pages
+* [Home](Home)
