@@ -3,4 +3,4 @@ A simple chess engine.
 ## Pages
 #### [Home](Home)
 #### [Installation](Installation)
-#### [Setup Crocrodile](SetupCrocrodile)
+#### [Setup Crocrodile](Setup-Crocrodile)
